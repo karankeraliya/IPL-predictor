@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv/
+env/
+ipl_env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Models
+models/
+
+# Data (Avoid tracking large files in git)
+data/raw/
+data/processed/
+data/features/
+data/scraped/
+
+# OS/IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
